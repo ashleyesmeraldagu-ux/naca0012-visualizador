@@ -1,5 +1,4 @@
-# naca0012-visualizador
-NACA 0012 — Visualizador Aerodinámico Interactivo
+
 # NACA 0012 — Visualizador Aerodinámico Interactivo
 
 Simulador interactivo del comportamiento aerodinámico del perfil NACA 0012,
